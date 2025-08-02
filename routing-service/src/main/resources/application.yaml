@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: routing-service
+
+graphhopper:
+  api:
+    key: ${GRAPHOPPER_API_KEY}
+
+storage:
+  coordinates:
+    longitude: ${STORAGE_LONGITUDE}
+    latitude: ${STORAGE_LATITUDE}
+
+server:
+  port: 8081
